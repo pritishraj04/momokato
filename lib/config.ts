@@ -50,11 +50,11 @@ export const APP_CONFIG = {
         homepage: true,
       },
       {
-        name: "Momo Kato - Boring Road",
-        address: "Ground Floor, Paras Lok Complex, Boring Road, Opposite Alankar Palace, Po. S.K.Puri, Ps. Kotwali, Patna Sadar, Patna, Bihar-800001",
-        phone: "+91 88770 02900",
+        name: "Momo Kato - Raja Bazar",
+        address: "Pillar No-35, Kusum Complex BMP Road, Bailey Road, Khajpura, Patna, Bihar 800014",
+        phone: "+91 8877002600",
         hours: "11 AM - 11 PM",
-        mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d900.2154698107627!2d85.11868924142637!3d25.612390108532242!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDM2JzQ0LjYiTiA4NcKwMDcnMDkuNiJF!5e0!3m2!1sen!2sin!4v1774287148807!5m2!1sen!2sin",
+        mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d224.87483721149843!2d85.08026781529945!3d25.605002797406296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDM2JzE4LjQiTiA4NcKwMDQnNDkuMiJF!5e0!3m2!1sen!2sin!4v1796215592224!5m2!1sen!2sin",
         homepage: true,
       },
       {
